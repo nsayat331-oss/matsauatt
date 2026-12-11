@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Математикалық сауаттылық: ҰБТ-ға дайындыққа арналған 25 нұсқа, әр нұсқада 10 сұрақ, шешулерімен.">
+<title>Математикалық сауаттылық — ҰБТ</title>
+<style>
+:root{
+  --bg:#f4f6fa;--card:#ffffff;--ink:#18202e;--ink2:#3a4356;--muted:#677085;--line:#e2e6ee;
+  --accent:#0d8bb0;--accent-ink:#ffffff;--accent-soft:#dff1f7;--gold:#b98500;--gold-soft:#fff3d1;
+  --ok:#1b9450;--ok-soft:#e2f5ea;--bad:#d23f3f;--bad-soft:#fbe6e6;--water:#cfe8f5;--garden:#e3f2dc;
+  --s0:#0d8bb0;--s1:#e0a800;--s2:#e2704f;--s3:#2a9d8f;--s4:#8c6bb1;--s5:#6c7a89;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 2px 8px rgba(16,24,40,.05);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f131a;--card:#171d27;--ink:#e9edf4;--ink2:#c2c9d6;--muted:#8f98aa;--line:#283041;
+    --accent:#38b7da;--accent-ink:#06222c;--accent-soft:#163746;--gold:#f0c233;--gold-soft:#3a3115;
+    --ok:#41cf80;--ok-soft:#14321f;--bad:#f26b6b;--bad-soft:#3b1d20;--water:#18394b;--garden:#1d3320;
+    --s0:#38b7da;--s1:#f0c233;--s2:#f08a6c;--s3:#4cc2b2;--s4:#b28fd6;--s5:#95a3b3;
+    --shadow:none;color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+header.top{padding:22px 0 6px;display:flex;align-items:center;gap:14px}
+.logo{width:46px;height:46px;border-radius:14px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:24px;font-weight:800;flex:none}
+h1{font-size:21px;line-height:1.2;margin:0}
+.sub{margin:2px 0 0;color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.intro{padding:16px 18px;margin:14px 0 18px}
+.intro h2{font-size:17px;margin:0 0 6px}
+.intro p{margin:0;color:var(--ink2);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--ink2)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.vbtn{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:92px;padding:12px 6px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);transition:transform .12s,border-color .12s}
+.vbtn:hover{border-color:var(--accent);transform:translateY(-1px)}
+.vn{font-size:24px;font-weight:800;color:var(--accent);line-height:1}
+.vl{font-size:12.5px;color:var(--muted);margin-top:4px}
+.badge{margin-top:6px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px}
+.badge.hi{background:var(--ok-soft);color:var(--ok)}
+.badge.mid{background:var(--gold-soft);color:var(--gold)}
+.badge.lo{background:var(--bad-soft);color:var(--bad)}
+.bar-top{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 -16px;padding:10px 16px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+.back{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:6px 11px;font-size:14px;text-decoration:none;white-space:nowrap}
+.vt{font-weight:800;font-size:16px;flex:1;white-space:nowrap}
+.chip{font-size:13px;color:var(--ink2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.q{padding:16px 16px 14px;margin:14px 0;scroll-margin-top:64px}
+.qh{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.qn{width:30px;height:30px;border-radius:9px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+.topic{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;flex:1}
+.mark{font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.mark.ok{background:var(--ok-soft);color:var(--ok)}
+.mark.bad{background:var(--bad-soft);color:var(--bad)}
+.mark.skip{background:var(--gold-soft);color:var(--gold)}
+.qt{font-size:16px;margin:0 0 6px}
+.seq{font-size:20px;font-weight:800;text-align:center;margin:12px 0 2px;word-spacing:4px}
+.fig{display:block;width:100%;max-width:460px;height:auto;margin:10px auto 4px}
+.tblw{overflow-x:auto;margin:10px 0 4px}
+.tbl{border-collapse:collapse;width:100%;font-size:14.5px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 8px;text-align:center}
+.tbl th{background:var(--accent-soft);font-weight:700;font-size:13.5px}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;cursor:pointer;min-height:48px}
+.opt:hover{border-color:var(--accent)}
+.opt:disabled{opacity:1;color:var(--ink);cursor:default}
+.ol{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:14px;flex:none;color:var(--ink2)}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.sel .ol{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.ok .ol{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt.bad .ol{background:var(--bad);border-color:var(--bad);color:#fff}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.15;margin:0 2px;font-weight:600}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.fr>span:last-child{padding:0 4px}
+.sol{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+.sol summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:15px}
+.sol>div{margin-top:8px;font-size:15px;color:var(--ink2);background:var(--bg);border-radius:10px;padding:10px 12px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.btn{font:inherit;font-weight:700;border-radius:12px;padding:12px 18px;cursor:pointer;border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);flex:1}
+.result{padding:18px;margin:14px 0;text-align:center}
+.score{font-size:46px;font-weight:800;line-height:1;color:var(--accent)}
+.score small{font-size:20px;color:var(--muted);font-weight:700}
+.msg{margin:10px 0 4px;font-weight:700}
+.meta{color:var(--muted);font-size:14px}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:14px 0 2px}
+.dot{width:36px;height:36px;border-radius:10px;border:none;font:inherit;font-weight:800;font-size:14px;cursor:pointer}
+.dot.ok{background:var(--ok-soft);color:var(--ok)}
+.dot.bad{background:var(--bad-soft);color:var(--bad)}
+.dot.skip{background:var(--gold-soft);color:var(--gold)}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
+/* SVG суреттер */
+.fig text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.ttl{font-size:12.5px;font-weight:700;fill:var(--ink)}
+.tick{font-size:10.5px;fill:var(--muted)}
+.val{font-size:10.5px;font-weight:700;fill:var(--ink)}
+.lg{font-size:11.5px;fill:var(--ink)}
+.dim{font-size:12.5px;font-weight:700;fill:var(--ink)}
+.gl{stroke:var(--line);stroke-width:1}
+.axis{stroke:var(--muted);stroke-width:1.3}
+.bar{fill:var(--accent)}
+.line{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round}
+.pt{fill:var(--card);stroke:var(--accent);stroke-width:2.2}
+.slice{stroke:var(--card);stroke-width:1.5}
+.s0{fill:var(--s0)}.s1{fill:var(--s1)}.s2{fill:var(--s2)}.s3{fill:var(--s3)}.s4{fill:var(--s4)}.s5{fill:var(--s5)}
+.pl{font-size:11.5px;font-weight:800;fill:#fff;stroke:rgba(0,0,0,.45);stroke-width:2.6px;paint-order:stroke}
+.shape{fill:var(--accent-soft);stroke:var(--accent);stroke-width:2.2}
+.garden{fill:var(--garden)}
+.fence{fill:none;stroke:var(--ink2);stroke-width:3;stroke-dasharray:7 3}
+.gate{stroke:var(--gold);stroke-width:4;stroke-linecap:round}
+.wall{fill:var(--line);stroke:var(--muted);stroke-width:1}
+.ground{stroke:var(--muted);stroke-width:2}
+.rail{stroke:var(--gold);stroke-width:3;stroke-linecap:round}
+.rung{stroke:var(--gold);stroke-width:2}
+.ra{fill:none;stroke:var(--muted);stroke-width:1.3}
+.water{fill:var(--water)}
+.rim{fill:none;stroke:var(--gold);stroke-width:6}
+.dline{stroke:var(--ink);stroke-width:1.6;stroke-dasharray:5 4}
+.box{fill:none;stroke:var(--muted);stroke-width:2.5;stroke-linejoin:round}
+.ball{stroke:rgba(0,0,0,.25);stroke-width:1}
+.k-red{fill:#e04848}.k-blue{fill:#2f7fd8}.k-green{fill:#2ea85a}.k-yellow{fill:#f2c230}
+.sector{stroke:var(--card);stroke-width:2}
+.needle{fill:var(--ink)}
+.stick{stroke:#c9965c;stroke-width:4;stroke-linecap:round}
+.head{fill:#d23f3f}
+/* ===== Жаңа функциялар ===== */
+.gatecard{padding:20px 18px;margin:18px 0}
+.gatecard h2{margin:0 0 6px;font-size:20px}
+.gatecard p{color:var(--ink2);margin:0 0 14px;font-size:15px}
+.gatecard label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.gatecard input{width:100%;font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);margin-bottom:12px}
+.gatecard input.err{border-color:var(--bad)}
+.gatecard .btn{width:100%;margin-bottom:8px}
+.linkbtn{font:inherit;font-size:14px;background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;padding:10px;width:100%}
+.board{padding:16px 18px;margin:0 0 18px}
+.board h2{font-size:17px;margin:0 0 4px}
+.board ol{list-style:none;margin:10px 0 0;padding:0}
+.board li{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.bp{width:30px;text-align:center;font-weight:800}
+.bn{flex:1;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bv{color:var(--muted);font-size:13px}
+.bs{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent);white-space:nowrap}
+.note{margin-top:10px;font-size:14.5px;color:var(--ink2)}
+.rtools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.rtools .btn{padding:10px 14px;font-size:14px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;z-index:20;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo">∑</div>
+    <div>
+      <h1>Математикалық сауаттылық</h1>
+      <p class="sub">ҰБТ-ға дайындық · 25 нұсқа · әр нұсқада 10 сұрақ</p>
+    </div>
+  </header>
+  <main id="app"><noscript>Тест жұмыс істеуі үшін браузерде JavaScript қосулы болуы керек.</noscript></main>
+  <footer>Әр сұрақтың бір ғана дұрыс жауабы бар. «Тексеру» батырмасынан кейін нәтиже мен шешулер көрсетіледі.</footer>
+</div>
+<script>
+/* ================= Көмекші функциялар ================= */
+const NV = 25;
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function makeR(seed){
+  const f=mulberry32(seed);
+  return {
+    f,
+    int:(a,b)=>a+Math.floor(f()*(b-a+1)),
+    pick:arr=>arr[Math.floor(f()*arr.length)],
+    shuffle:arr=>{const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(f()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+  };
+}
+const r2=x=>Math.round(x*100)/100;
+function fmt(n){
+  const neg=n<0; let [i,d]=String(r2(Math.abs(n))).split('.');
+  if(i.length>4) i=i.replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+  return (neg?'−':'')+i+(d?','+d:'');
+}
+const tg=v=>fmt(v)+'\u00a0теңге';
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const pad=n=>String(n).padStart(2,'0');
+const tm=m=>{m=((m%1440)+1440)%1440;return pad(Math.floor(m/60))+':'+pad(m%60);};
+const dur=m=>{const h=Math.floor(m/60),mm=m%60;return h+' сағ'+(mm?' '+mm+' мин':'');};
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b];}return a;}
+const fr=(n,d)=>{const g=gcd(n,d);return {n:n/g,d:d/g};};
+const frKey=f=>f.n+'/'+f.d;
+const frTxt=f=>f.d===1?String(f.n):f.n+'/'+f.d;
+const frHtml=f=>f.d===1?String(f.n):`<span class="fr"><span>${f.n}</span><span>${f.d}</span></span>`;
+const FRAC={key:frKey,render:frHtml};
+const sum=a=>a.reduce((x,y)=>x+y,0);
+
+function niceStep(v){v=Math.abs(v);if(v<20)return 1;if(v<100)return 5;if(v<1000)return 10;if(v<10000)return 100;if(v<100000)return 1000;return 10000;}
+
+function buildOptions(R,g){
+  const render=g.render||fmt;
+  const key=g.key||(v=>typeof v==='number'?String(r2(v)):String(v));
+  const vals=[g.correct], seen=new Set([key(g.correct)]);
+  const add=v=>{
+    if(vals.length>=4||v===null||v===undefined) return;
+    if(typeof v==='number'){ if(!isFinite(v)) return; if(v<0&&!g.neg) return; if(v===0&&!g.zero) return; }
+    if(typeof v==='object'&&v.n!==undefined&&(v.n<=0||v.n>v.d)) return;
+    const k=key(v); if(seen.has(k)) return; seen.add(k); vals.push(v);
+  };
+  (g.distract||[]).forEach(add);
+  if(g.pool) R.shuffle(g.pool).forEach(add);
+  if(typeof g.correct==='number'){const st=g.step||niceStep(g.correct);for(let i=1;vals.length<4&&i<40;i++){add(r2(g.correct+st*i));add(r2(g.correct-st*i));}}
+  if(vals.length<4) throw new Error('Жауап нұсқалары жеткіліксіз');
+  const order=R.shuffle([0,1,2,3]);
+  return {options:order.map(j=>render(vals[j])),answer:order.indexOf(0)};
+}
+
+/* ================= Деректер ================= */
+const NAMES=['Айгерім','Нұрлан','Дәулет','Әсел','Ерлан','Мадина','Арман','Жанар','Бауыржан','Дана','Сәуле','Тимур','Аружан','Ернар','Ақбота','Мирас'];
+const CITIES=['Алматы','Астана','Шымкент','Қарағанды','Ақтөбе','Павлодар','Түркістан','Атырау','Өскемен','Қостанай','Тараз','Семей'];
+const MON_S=['Қаң','Ақп','Нау','Сәу','Мам','Мау','Шіл','Там','Қыр','Қаз','Қар','Жел'];
+const MON_F=['қаңтар','ақпан','наурыз','сәуір','мамыр','маусым','шілде','тамыз','қыркүйек','қазан','қараша','желтоқсан'];
+const MON_G=['қаңтардың','ақпанның','наурыздың','сәуірдің','мамырдың','маусымның','шілденің','тамыздың','қыркүйектің','қазанның','қарашаның','желтоқсанның'];
+const MON_L=[31,28,31,30,31,30,31,31,30,31,30,31];
+const DAY_S=['Дс','Сс','Ср','Бс','Жм','Сб','Жс'];
+const DAYS=['дүйсенбі','сейсенбі','сәрсенбі','бейсенбі','жұма','сенбі','жексенбі'];
+
+/* ================= SVG суреттер ================= */
+const svgOpen=(w,h,label)=>`<svg class="fig" viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">`;
+const f1=x=>(+x).toFixed(1);
+function table(head,rows){
+  return `<div class="tblw"><table class="tbl"><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+function barChart(title,cats,vals){
+  const W=340,H=236,L=36,Rm=8,T=32,B=30,pw=W-L-Rm,ph=H-T-B;
+  const maxV=Math.max(20,Math.ceil(Math.max(...vals)/20)*20), step=maxV<=100?20:40;
+  let s=svgOpen(W,H,title)+`<text x="${W/2}" y="16" class="ttl" text-anchor="middle">${title}</text>`;
+  for(let g=0;g<=maxV;g+=step){const y=T+ph-g/maxV*ph;s+=`<line x1="${L}" x2="${W-Rm}" y1="${f1(y)}" y2="${f1(y)}" class="gl"/><text x="${L-5}" y="${f1(y+3.5)}" class="tick" text-anchor="end">${g}</text>`;}
+  const n=cats.length,bw=pw/n;
+  cats.forEach((c,i)=>{const v=vals[i],h=v/maxV*ph,w=bw*0.6,x=L+i*bw+(bw-w)/2,y=T+ph-h;
+    s+=`<rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(h)}" rx="3" class="bar"/><text x="${f1(x+w/2)}" y="${f1(y-4)}" class="val" text-anchor="middle">${v}</text><text x="${f1(x+w/2)}" y="${H-B+16}" class="tick" text-anchor="middle">${c}</text>`;});
+  return s+`<line x1="${L}" x2="${W-Rm}" y1="${T+ph}" y2="${T+ph}" class="axis"/></svg>`;
+}
+function lineChart(o){
+  const W=340,H=240,L=40,Rm=14,T=36,B=34,pw=W-L-Rm,ph=H-T-B,n=o.ys.length;
+  const Y=v=>T+(o.yMax-v)/(o.yMax-o.yMin)*ph, X=i=>L+i*pw/(n-1);
+  let s=svgOpen(W,H,o.title)+`<text x="${W/2}" y="16" class="ttl" text-anchor="middle">${o.title}</text>`;
+  for(let g=o.yMin;g<=o.yMax;g+=o.yStep) s+=`<line x1="${L}" x2="${W-Rm}" y1="${f1(Y(g))}" y2="${f1(Y(g))}" class="${g===0?'axis':'gl'}"/><text x="${L-5}" y="${f1(Y(g)+3.5)}" class="tick" text-anchor="end">${fmt(g)}</text>`;
+  for(let i=0;i<n;i++) s+=`<line x1="${f1(X(i))}" x2="${f1(X(i))}" y1="${T}" y2="${T+ph}" class="gl"/><text x="${f1(X(i))}" y="${T+ph+16}" class="tick" text-anchor="middle">${o.xl[i]}</text>`;
+  s+=`<polyline points="${o.ys.map((v,i)=>f1(X(i))+','+f1(Y(v))).join(' ')}" class="line"/>`;
+  o.ys.forEach((v,i)=>{s+=`<circle cx="${f1(X(i))}" cy="${f1(Y(v))}" r="3.6" class="pt"/><text x="${f1(X(i))}" y="${f1(Y(v)-8)}" class="val" text-anchor="middle">${fmt(v)}</text>`;});
+  if(o.yUnit) s+=`<text x="${L-5}" y="${T-14}" class="tick" text-anchor="end">${o.yUnit}</text>`;
+  if(o.xUnit) s+=`<text x="${W-Rm}" y="${H-3}" class="tick" text-anchor="end">${o.xUnit}</text>`;
+  return s+'</svg>';
+}
+function pieChart(title,labels,pcts){
+  const W=340,H=212,cx=100,cy=114,r=84; let a=-Math.PI/2;
+  let s=svgOpen(W,H,title)+`<text x="${W/2}" y="16" class="ttl" text-anchor="middle">${title}</text>`;
+  pcts.forEach((p,i)=>{const a1=a+p/100*2*Math.PI;
+    s+=`<path d="M${cx},${cy} L${f1(cx+r*Math.cos(a))},${f1(cy+r*Math.sin(a))} A${r},${r} 0 ${p>50?1:0} 1 ${f1(cx+r*Math.cos(a1))},${f1(cy+r*Math.sin(a1))} Z" class="slice s${i}"/>`;
+    const am=(a+a1)/2; s+=`<text x="${f1(cx+r*0.63*Math.cos(am))}" y="${f1(cy+r*0.63*Math.sin(am)+4)}" class="pl" text-anchor="middle">${p}%</text>`; a=a1;});
+  labels.forEach((l,i)=>{const y=58+i*24;s+=`<rect x="200" y="${y-10}" width="13" height="13" rx="3" class="s${i}"/><text x="219" y="${y+1}" class="lg">${l}</text>`;});
+  return s+'</svg>';
+}
+function floorPlan(A,B,C,D){
+  const W=340,H=226,s=Math.min(230/A,160/B),ox=(W-A*s)/2,oy=32;
+  const P=(x,y)=>f1(ox+x*s)+','+f1(oy+y*s);
+  let g=svgOpen(W,H,'Бөлменің жоспары')+`<polygon points="${[P(0,0),P(A,0),P(A,B-D),P(A-C,B-D),P(A-C,B),P(0,B)].join(' ')}" class="shape"/>`;
+  g+=`<text x="${f1(ox+A*s/2)}" y="${oy-9}" class="dim" text-anchor="middle">${fmt(A)} м</text>`;
+  g+=`<text x="${f1(ox-8)}" y="${f1(oy+B*s/2+4)}" class="dim" text-anchor="end">${fmt(B)} м</text>`;
+  g+=`<text x="${f1(ox+(A-C/2)*s)}" y="${f1(oy+(B-D)*s-8)}" class="dim" text-anchor="middle">${fmt(C)} м</text>`;
+  g+=`<text x="${f1(ox+(A-C)*s+8)}" y="${f1(oy+(B-D/2)*s+4)}" class="dim">${fmt(D)} м</text>`;
+  return g+'</svg>';
+}
+function fencePlan(a,b,gt){
+  const W=340,H=232,s=Math.min(240/a,140/b),w=a*s,h=b*s,ox=(W-w)/2,oy=34,gw=Math.max(gt*s,18),gx=ox+(w-gw)/2,by=oy+h;
+  let t=svgOpen(W,H,'Бақшаның жоспары')+`<rect x="${f1(ox)}" y="${oy}" width="${f1(w)}" height="${f1(h)}" class="garden"/>`;
+  t+=`<polyline points="${f1(gx)},${f1(by)} ${f1(ox)},${f1(by)} ${f1(ox)},${oy} ${f1(ox+w)},${oy} ${f1(ox+w)},${f1(by)} ${f1(gx+gw)},${f1(by)}" class="fence"/>`;
+  t+=`<line x1="${f1(gx)}" y1="${f1(by)}" x2="${f1(gx+Math.min(gw,40)*0.8)}" y2="${f1(by+Math.min(gw,40)*0.55)}" class="gate"/>`;
+  t+=`<text x="${f1(ox+w/2)}" y="${oy-9}" class="dim" text-anchor="middle">${fmt(a)} м</text>`;
+  t+=`<text x="${f1(ox-8)}" y="${f1(oy+h/2+4)}" class="dim" text-anchor="end">${fmt(b)} м</text>`;
+  t+=`<text x="${f1(gx+gw/2)}" y="${f1(by+40)}" class="dim" text-anchor="middle">қақпа ${fmt(gt)} м</text>`;
+  return t+'</svg>';
+}
+function ladderFig(a,b,c){
+  const W=340,H=226,s=Math.min(160/b,190/a),wx=250,gy=196,bx=wx-a*s,ty=gy-b*s;
+  let g=svgOpen(W,H,'Қабырғаға сүйелген баспалдақ')+`<rect x="${wx}" y="${f1(ty-18)}" width="16" height="${f1(gy-ty+18)}" class="wall"/><line x1="30" x2="310" y1="${gy}" y2="${gy}" class="ground"/>`;
+  const dx=wx-bx,dy=ty-gy,len=Math.hypot(dx,dy),nx=-dy/len*5,ny=dx/len*5;
+  g+=`<line x1="${f1(bx+nx)}" y1="${f1(gy+ny)}" x2="${f1(wx+nx)}" y2="${f1(ty+ny)}" class="rail"/><line x1="${f1(bx-nx)}" y1="${f1(gy-ny)}" x2="${f1(wx-nx)}" y2="${f1(ty-ny)}" class="rail"/>`;
+  const k=Math.floor(len/16); for(let i=1;i<k;i++){const px=bx+dx*i/k,py=gy+dy*i/k;g+=`<line x1="${f1(px+nx)}" y1="${f1(py+ny)}" x2="${f1(px-nx)}" y2="${f1(py-ny)}" class="rung"/>`;}
+  g+=`<path d="M${wx-12},${gy} L${wx-12},${gy-12} L${wx},${gy-12}" class="ra"/>`;
+  g+=`<text x="${f1((bx+wx)/2-16)}" y="${f1((gy+ty)/2-6)}" class="dim" text-anchor="end">${fmt(c)} м</text>`;
+  g+=`<text x="${f1((bx+wx)/2)}" y="${gy+20}" class="dim" text-anchor="middle">${fmt(a)} м</text>`;
+  g+=`<text x="${wx+24}" y="${f1((gy+ty)/2+4)}" class="dim">h = ?</text>`;
+  return g+'</svg>';
+}
+function poolFig(d){
+  const W=340,H=210,cx=170,cy=105,r=82;
+  return svgOpen(W,H,'Дөңгелек бассейн')+`<circle cx="${cx}" cy="${cy}" r="${r}" class="water"/><circle cx="${cx}" cy="${cy}" r="${r}" class="rim"/><line x1="${cx-r}" y1="${cy}" x2="${cx+r}" y2="${cy}" class="dline"/><circle cx="${cx}" cy="${cy}" r="3" class="needle"/><text x="${cx}" y="${cy-10}" class="dim" text-anchor="middle">d = ${fmt(d)} м</text></svg>`;
+}
+function ballsFig(R,list){
+  let arr=[]; list.forEach(([c,n])=>{for(let i=0;i<n;i++)arr.push(c);}); arr=R.shuffle(arr);
+  const cols=9,r=11,gp=5,cell=2*r+gp,rows=Math.ceil(arr.length/cols),W=340,bw=cols*cell+gp+8,bx=(W-bw)/2,bh=rows*cell+15,by=12,H=by+bh+12;
+  let s=svgOpen(W,H,'Қораптағы шарлар')+`<path d="M${f1(bx)},${by} L${f1(bx)},${by+bh} L${f1(bx+bw)},${by+bh} L${f1(bx+bw)},${by}" class="box"/>`;
+  arr.forEach((c,i)=>{const row=Math.floor(i/cols),col=i%cols;s+=`<circle cx="${f1(bx+4+gp+r+col*cell)}" cy="${by+bh-5-r-row*cell}" r="${r}" class="ball ${c}"/>`;});
+  return s+'</svg>';
+}
+function spinnerFig(R,cols){
+  const W=340,H=216,cx=170,cy=108,r=94; let s=svgOpen(W,H,'Айналмалы дөңгелек');
+  for(let i=0;i<8;i++){const a0=-Math.PI/2+i*Math.PI/4,a1=a0+Math.PI/4;
+    s+=`<path d="M${cx},${cy} L${f1(cx+r*Math.cos(a0))},${f1(cy+r*Math.sin(a0))} A${r},${r} 0 0 1 ${f1(cx+r*Math.cos(a1))},${f1(cy+r*Math.sin(a1))} Z" class="sector ${cols[i]}"/>`;}
+  const an=(R.int(0,7)*45+R.int(10,35))*Math.PI/180-Math.PI/2, L=r*0.7, px=-Math.sin(an)*6, py=Math.cos(an)*6;
+  s+=`<polygon points="${f1(cx+L*Math.cos(an))},${f1(cy+L*Math.sin(an))} ${f1(cx+px)},${f1(cy+py)} ${f1(cx-px)},${f1(cy-py)}" class="needle"/><circle cx="${cx}" cy="${cy}" r="9" class="needle"/>`;
+  return s+'</svg>';
+}
+function sticksFig(square){
+  const u=26,figs=[]; let segs;
+  for(let n=1;n<=3;n++){
+    segs=[];
+    if(square){
+      for(let i=0;i<n;i++){segs.push([i*u,0,(i+1)*u,0]);segs.push([i*u,u,(i+1)*u,u]);}
+      for(let j=0;j<=n;j++) segs.push([j*u,0,j*u,u]);
+    }else{
+      const h=u*0.866,Bp=k=>[k*u,h],Tp=k=>[(k+0.5)*u,0],zz=[];
+      for(let k=0;zz.length<n+2;k++){zz.push(Bp(k));if(zz.length<n+2)zz.push(Tp(k));}
+      for(let i=0;i<zz.length-1;i++) segs.push([...zz[i],...zz[i+1]]);
+      for(let i=0;i<n;i++){ if(i%2===0){const k=i/2;segs.push([...Bp(k),...Bp(k+1)]);} else {const k=(i-1)/2;segs.push([...Tp(k),...Tp(k+1)]);} }
+    }
+    const wmax=Math.max(...segs.flatMap(s=>[s[0],s[2]]));
+    figs.push({segs,w:wmax,n});
+  }
+  const gap=42,total=sum(figs.map(f=>f.w))+gap*2,W=340,H=110,ox0=(W-total)/2,oy=26;
+  let s=svgOpen(W,H,'Сіріңкеден құралған фигуралар'),ox=ox0;
+  figs.forEach(f=>{
+    f.segs.forEach(([x1,y1,x2,y2])=>{const dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy),e=3/L;
+      s+=`<line x1="${f1(ox+x1+dx*e)}" y1="${f1(oy+y1+dy*e)}" x2="${f1(ox+x2-dx*e)}" y2="${f1(oy+y2-dy*e)}" class="stick"/><circle cx="${f1(ox+x2-dx*e*1.6)}" cy="${f1(oy+y2-dy*e*1.6)}" r="2.8" class="head"/>`;});
+    s+=`<text x="${f1(ox+f.w/2)}" y="${oy+u+30}" class="tick" text-anchor="middle">${f.n}-фигура</text>`;
+    ox+=f.w+gap;
+  });
+  return s+'</svg>';
+}
+
+/* ================= 1. Пайыздар ================= */
+function t1a(R){
+  const [item,lo,hi]=R.pick([['бір жұп кроссовка',15,45],['қысқы күртеше',20,60],['мектеп рюкзагы',8,25],['сымсыз құлаққап',10,40],['спорт костюмі',18,50],['смарт-сағат',25,80]]);
+  const P=R.int(lo,hi)*1000,d=R.pick([10,15,20,25,30,35,40]),name=R.pick(NAMES),disc=P*d/100,ans=P-disc;
+  return {q:`Дүкенде бағасы ${tg(P)} болатын ${item} ${d}% жеңілдікпен сатылып жатыр. ${name} оны жеңілдікпен неше теңгеге сатып алады?`,
+    correct:ans,distract:[disc,P+disc,P-disc/2],render:tg,
+    sol:`Жеңілдік: ${fmt(P)} · ${d} : 100 = ${fmt(disc)} теңге.<br>Жаңа баға: ${fmt(P)} − ${fmt(disc)} = <b>${tg(ans)}</b>.`};
+}
+function t1b(R){
+  const [it,lo,hi]=R.pick([['Телефонның',10,40],['Тоңазытқыштың',15,50],['Велосипедтің',8,30],['Ноутбуктің',20,60],['Теледидардың',12,45]]);
+  const P=R.int(lo,hi)*10000,a=R.pick([10,20,25,30]),b=R.pick([10,20,25,30]),P1=P*(100+a)/100,ans=P1*(100-b)/100;
+  return {q:`${it} бағасы алдымен ${a}%-ға қымбаттады, ал бір айдан кейін жаңа бағасы ${b}%-ға арзандады. Бастапқы бағасы ${tg(P)} болса, соңғы бағасы қанша?`,
+    correct:ans,distract:[P*(100+a-b)/100,P1,P*(100-b)/100],render:tg,
+    sol:`Қымбаттағаннан кейін: ${fmt(P)} · ${fmt(1+a/100)} = ${fmt(P1)} теңге.<br>Арзандағаннан кейін: ${fmt(P1)} · ${fmt(1-b/100)} = <b>${tg(ans)}</b>.<br><i>Пайыздарды жай ғана қосып-азайтуға болмайды: екінші өзгеріс жаңа бағадан есептеледі.</i>`};
+}
+function t1c(R){
+  const N=R.pick([20,25,50]),g=R.int(Math.ceil(N*0.3),Math.floor(N*0.7)),p=g*100/N;
+  const [c0,c1]=R.pick([['Сыныпта','сыныпта'],['Мектеп хорында','хорда'],['Би үйірмесінде','үйірмеде'],['Жазғы лагерьдің бір тобында','топта']]);
+  return {q:`${c0} ${N} оқушы бар, олардың ${p}%-ы — қыздар. ${cap(c1)} неше ұл бар?`,
+    correct:N-g,distract:[g,100-p,N-Math.round(p/10)],
+    sol:`Қыздар: ${N} · ${p} : 100 = ${g}.<br>Ұлдар: ${N} − ${g} = <b>${N-g}</b>.`};
+}
+function t1d(R){
+  const S=R.pick([100000,150000,200000,250000,300000,400000,500000]),r=R.pick([10,12,14,15,16,20]),name=R.pick(NAMES),S1=S*(100+r)/100,ans=S1*(100+r)/100;
+  return {q:`${name} банктегі депозитке ${tg(S)} салды. Банк әр жылдың соңында шоттағы сомаға ${r}% қосады. Ақша шешілмесе, 2 жылдан кейін шотта неше теңге болады?`,
+    correct:ans,distract:[S*(100+2*r)/100,S1,ans-S],render:tg,
+    sol:`1-жылдан кейін: ${fmt(S)} · ${fmt(1+r/100)} = ${fmt(S1)} теңге.<br>2-жылдан кейін: ${fmt(S1)} · ${fmt(1+r/100)} = <b>${tg(ans)}</b>.<br><i>Екінші жылы пайыз жаңа сомаға есептеледі (күрделі пайыз).</i>`};
+}
+
+/* ================= 2. Пропорция ================= */
+function t2a(R){
+  const M=R.pick([100000,200000,250000,500000,1000000,2000000]),c=R.int(2,12),k=M/100000,ans=c*k;
+  return {q:`Картаның масштабы 1 : ${fmt(M)}. Картада екі елді мекеннің арақашықтығы ${c} см. Олардың арасындағы нақты қашықтық неше километр?`,
+    correct:ans,distract:[ans*10,ans/10,ans*100],render:v=>fmt(v)+' км',
+    sol:`Картадағы 1 см жердегі ${fmt(M)} см-ге тең, яғни ${fmt(k)} км.<br>${c} · ${fmt(k)} = <b>${fmt(ans)} км</b>.`};
+}
+function t2b(R){
+  const [dish,ingr,unit,us]=R.pick([['бауырсақ','ұн','грамм',[80,100,120,150]],['палау','күріш','грамм',[100,120,150]],['құймақ','сүт','миллилитр',[100,120,150,200]],['көкөніс салаты','қызанақ','грамм',[60,80,100]],['шарлотка','алма','грамм',[75,100,125]]]);
+  const u=R.pick(us),N=R.pick([4,5,6,8]); let K; do{K=R.int(3,15);}while(K===N);
+  const g=u*N,ans=u*K;
+  return {q:`${N} адамға арналған ${dish} рецептінде ${fmt(g)} ${unit} ${ingr} бар. ${K} адамға осы тағамды дайындау үшін неше ${unit} ${ingr} керек?`,
+    correct:ans,distract:[ans+u,ans-u,g+K-N],render:v=>fmt(v)+' '+unit,
+    sol:`1 адамға: ${fmt(g)} : ${N} = ${u} ${unit}.<br>${K} адамға: ${u} · ${K} = <b>${fmt(ans)} ${unit}</b>.`};
+}
+function t2c(R){
+  let a=2,b=3,d=6,x=4,T=12;
+  for(let t=0;t<100;t++){x=R.int(2,12);b=R.int(2,10);T=b*x;const ds=[];for(let k=2;k<=12;k++) if(T%k===0&&k!==b&&T/k>=2) ds.push(k); if(ds.length){a=R.pick(ds);d=T/a;break;}}
+  const job=R.pick(['бір үйді жөндеп','жолдың бір бөлігін жөндеп','мектеп қоршауын бояп','бақшаны отап']);
+  const wrong=d*b/a;
+  return {q:`${a} жұмысшы ${job} ${d} күнде бітіреді. Дәл осындай қарқынмен жұмыс істейтін ${b} жұмысшы бұл жұмысты неше күнде бітіреді?`,
+    correct:x,distract:[Number.isInteger(wrong)?wrong:null,d+a-b,d-a+b,x+1],render:v=>fmt(v)+' күн',
+    sol:`Жұмыстың көлемі: ${a} · ${d} = ${T} «жұмысшы-күн».<br>${T} : ${b} = <b>${x} күн</b>.<br><i>Жұмысшы саны артса, уақыт азаяды — кері пропорционалдық.</i>`};
+}
+function t2d(R){
+  const f=R.pick([6,7,8,9,10,12]),D=R.pick([200,300,400,500,600,700,800]),p=R.pick([240,250,260,270,280,290]),name=R.pick(NAMES),L=f*D/100,ans=L*p;
+  return {q:`Көлік әр 100 км жолға ${f} литр бензин жұмсайды. ${name} көлікпен ${D} км жол жүрмекші. 1 литр бензиннің бағасы ${p} теңге болса, бензинге барлығы неше теңге жұмсалады?`,
+    correct:ans,distract:[ans*2,ans/10,ans+f*p],render:tg,
+    sol:`Қажет бензин: ${D} : 100 · ${f} = ${L} литр.<br>Құны: ${L} · ${p} = <b>${tg(ans)}</b>.`};
+}
+
+/* ================= 3. Бағанды диаграмма ================= */
+const BAR_CTX=[
+  {title:'Дүкеннің айлық табысы (мың теңге)',kind:'m',what:'дүкеннің табысы',unit:'мың теңге',avg:n=>`Осы ${n} айдағы орташа айлық табыс неше мың теңге?`},
+  {title:'Интернет-дүкенге түскен тапсырыстар саны',kind:'m',what:'тапсырыстар саны',unit:'тапсырыс',avg:n=>`Осы ${n} айда интернет-дүкенге айына орта есеппен неше тапсырыс түскен?`},
+  {title:'Кітапханадан берілген кітаптар саны',kind:'d',what:'берілген кітаптар саны',unit:'кітап',avg:n=>`Осы ${n} күнде кітапханадан күніне орта есеппен неше кітап берілген?`},
+  {title:'Мектеп асханасында сатылған бәліштер саны',kind:'d',what:'сатылған бәліштер саны',unit:'бәліш',avg:n=>`Асханада күніне орта есеппен неше бәліш сатылған?`},
+  {title:'Үйірмелерге қатысатын оқушылар саны',kind:'c',what:'',unit:'оқушы',avg:n=>`Бір үйірмеге орта есеппен неше оқушы қатысады?`}
+];
+function barCats(R,ctx){
+  if(ctx.kind==='m'){const s=R.int(0,6);return {cats:MON_S.slice(s,s+6),full:MON_F.slice(s,s+6)};}
+  if(ctx.kind==='d') return {cats:DAY_S.slice(0,5),full:DAYS.slice(0,5)};
+  const c=R.shuffle(['Шахмат','Футбол','Домбыра','Бокс','Би','Хор','Сурет']).slice(0,5);return {cats:c,full:c};
+}
+const barVals=(R,n)=>Array.from({length:n},()=>R.int(3,19)*5);
+function t3a(R){
+  const ctx=R.pick(BAR_CTX),d=barCats(R,ctx),n=d.cats.length; let v,mx,mn;
+  for(let k=0;k<300;k++){v=barVals(R,n);mx=Math.max(...v);mn=Math.min(...v);if(v.filter(x=>x===mx).length===1&&v.filter(x=>x===mn).length===1&&mx-mn>=20)break;}
+  const srt=[...v].sort((a,b)=>b-a);
+  return {fig:barChart(ctx.title,d.cats,v),q:`Диаграммаға сүйеніп, ең үлкен және ең кіші көрсеткіштердің айырмасын табыңыз.`,
+    correct:mx-mn,distract:[srt[1]-mn,mx-srt[n-2],mx+mn],step:5,render:x=>fmt(x)+' '+ctx.unit,
+    sol:`Ең үлкен мән — ${mx}, ең кіші мән — ${mn}.<br>${mx} − ${mn} = <b>${mx-mn} ${ctx.unit}</b>.`};
+}
+function t3b(R){
+  const ctx=R.pick(BAR_CTX),d=barCats(R,ctx),n=d.cats.length,v=Array.from({length:n},()=>R.int(4,18)*5);
+  let s=sum(v); while(s%n!==0){v[n-1]+=5;s+=5;}
+  const avg=s/n,mx=Math.max(...v),mn=Math.min(...v),mid=(mx+mn)/2;
+  return {fig:barChart(ctx.title,d.cats,v),q:ctx.avg(n),
+    correct:avg,distract:[Number.isInteger(mid)?mid:avg-5,Number.isInteger(s/(n-1))?s/(n-1):avg+10,avg+5],step:5,render:x=>fmt(x)+' '+ctx.unit,
+    sol:`Барлығы: ${v.join(' + ')} = ${s}.<br>Орташа мән: ${s} : ${n} = <b>${fmt(avg)} ${ctx.unit}</b>.`};
+}
+function t3c(R){
+  const ctx=R.pick(BAR_CTX.filter(c=>c.kind!=='c')),d=barCats(R,ctx),n=d.cats.length,isM=ctx.kind==='m'; let v,inc,best=1;
+  for(let k=0;k<300;k++){v=barVals(R,n);inc=v.slice(1).map((x,i)=>x-v[i]);const m=Math.max(...inc);if(m>0&&inc.filter(x=>x===m).length===1){best=inc.indexOf(m)+1;break;}}
+  const nm=i=>cap(d.full[i]),mxI=v.indexOf(Math.max(...v));
+  return {fig:barChart(ctx.title,d.cats,v),
+    q:isM?`Қай айда ${ctx.what} алдыңғы аймен салыстырғанда ең көп өсті?`:`Қай күні ${ctx.what} алдыңғы күнмен салыстырғанда ең көп өсті?`,
+    correct:nm(best),distract:[mxI>0?nm(mxI):null],pool:d.full.slice(1).map(cap),render:x=>x,
+    sol:`Алдыңғы ${isM?'аймен':'күнмен'} салыстырғандағы өзгеріс: ${inc.map((x,i)=>`${nm(i+1)}: ${x>0?'+':''}${fmt(x)}`).join('; ')}.<br>Ең көп өсім: <b>${nm(best)}</b> (+${inc[best-1]}).`};
+}
+const PCT_PAIRS=[[20,25],[20,50],[20,75],[20,100],[40,25],[40,50],[40,75],[60,25],[60,50],[80,25],[25,20],[50,20],[75,20],[30,50],[50,40],[50,80],[25,40],[25,60],[25,80]];
+function t3d(R){
+  const ctx=R.pick(BAR_CTX.filter(c=>c.kind!=='c')),d=barCats(R,ctx),n=d.cats.length,isM=ctx.kind==='m';
+  const [v1,p]=R.pick(PCT_PAIRS),v2=v1*(100+p)/100,i=R.int(0,n-2),v=barVals(R,n); v[i]=v1; v[i+1]=v2;
+  const A=d.full[i],B=d.full[i+1];
+  return {fig:barChart(ctx.title,d.cats,v),
+    q:isM?`${cap(B)} айында ${ctx.what} ${A} айымен салыстырғанда неше пайызға өсті?`:`${cap(B)} күні ${ctx.what} ${A} күнімен салыстырғанда неше пайызға өсті?`,
+    correct:p,distract:[v2-v1,Math.round((v2-v1)/v2*100),p+10],render:x=>fmt(x)+'%',
+    sol:`Өсім: ${v2} − ${v1} = ${v2-v1}.<br>Пайызбен: ${v2-v1} : ${v1} · 100% = <b>${p}%</b>.<br><i>Пайыз бастапқы мәннен (${v1}) есептеледі.</i>`};
+}
+
+/* ================= 4. Графиктер ================= */
+function tempData(R){let ys;for(let k=0;k<300;k++){ys=Array.from({length:7},()=>R.int(-20,3));const mn=Math.min(...ys),mx=Math.max(...ys);if(mn<0&&mx-mn>=8)break;}return ys;}
+function tempChart(R,ys){
+  const mn=Math.min(...ys),mx=Math.max(...ys);
+  return lineChart({title:`${R.pick(['Желтоқсандағы','Қаңтардағы','Ақпандағы'])} түскі температура, °C`,xl:DAY_S,ys,yMin:Math.floor((mn-2)/5)*5,yMax:Math.max(5,Math.ceil((mx+2)/5)*5),yStep:5,yUnit:'°C'});
+}
+function t4a(R){
+  const ys=tempData(R),mx=Math.max(...ys),mn=Math.min(...ys);
+  return {fig:tempChart(R,ys),q:`Графикте бір аптадағы түскі ауа температурасы көрсетілген. Апта ішіндегі ең жоғары және ең төмен температураның айырмасы неше градус?`,
+    correct:mx-mn,distract:[Math.abs(mx+mn),Math.abs(mn),mx-mn+2],render:x=>fmt(x)+'°',
+    sol:`Ең жоғары температура: ${fmt(mx)} °C, ең төмен температура: ${fmt(mn)} °C.<br>${fmt(mx)} − (${fmt(mn)}) = <b>${mx-mn}°</b>.`};
+}
+function t4b(R){
+  let ys=tempData(R),th=-10,c=0;
+  for(const t of R.shuffle([-5,-10,-15])){const y2=ys.map(v=>v===t?v-1:v),cc=y2.filter(v=>v<t).length;if(cc>=1&&cc<=6){th=t;ys=y2;c=cc;break;}}
+  if(!c){ys=ys.map(v=>v===th?v-1:v);c=ys.filter(v=>v<th).length;if(!c){ys[2]=-14;c=ys.filter(v=>v<th).length;}}
+  const list=ys.map((v,i)=>[v,i]).filter(([v])=>v<th).map(([v,i])=>`${DAY_S[i]} (${fmt(v)}°)`);
+  return {fig:tempChart(R,ys),q:`Графикке сүйеніп, ауа температурасы ${fmt(th)} °C-тан төмен болған күндер санын табыңыз.`,
+    correct:c,distract:[c+1,c-1,7-c,c+2],zero:true,render:x=>x+' күн',
+    sol:`${fmt(th)} °C-тан төмен мәндер: ${list.join(', ')}.<br>Барлығы: <b>${c} күн</b>.`};
+}
+function rideData(R){
+  let sp;
+  for(let k=0;k<300;k++){sp=Array.from({length:5},()=>R.pick([10,15,20,25]));sp[R.int(1,4)]=0;const m=Math.max(...sp);if(sp.filter(x=>x===m).length===1)break;}
+  const ds=[0];sp.forEach(v=>ds.push(ds[ds.length-1]+v));
+  const top=ds[5],yMax=Math.ceil((top+5)/10)*10;
+  const fig=lineChart({title:'Велосипедшінің жүрген жолы',xl:['0','1','2','3','4','5'],ys:ds,yMin:0,yMax,yStep:yMax>80?20:10,yUnit:'км',xUnit:'уақыт, сағ'});
+  return {sp,ds,fig,T:top};
+}
+function t4c(R){
+  const {sp,fig,T}=rideData(R),avg=T/5;
+  return {fig,q:`Графикте велосипедшінің жүрген жолының (км) уақытқа (сағ) тәуелділігі көрсетілген. Аялдаманы қоса есептегенде, велосипедшінің бүкіл жолдағы орташа жылдамдығы қандай?`,
+    correct:avg,distract:[r2(T/4),Math.max(...sp),T],render:x=>fmt(x)+' км/сағ',
+    sol:`5 сағатта жүрген жолы — ${T} км (графиктің соңғы нүктесі).<br>v = ${T} : 5 = <b>${fmt(avg)} км/сағ</b>.<br><i>Графиктің көлденең бөлігі — аялдама, ол да уақытқа кіреді.</i>`};
+}
+function t4d(R){
+  const {sp,fig}=rideData(R),m=Math.max(...sp),bi=sp.indexOf(m),iv=i=>`${i}–${i+1} сағ`;
+  return {fig,q:`Графикте велосипедшінің жүрген жолының (км) уақытқа (сағ) тәуелділігі көрсетілген. Велосипедші қай уақыт аралығында ең жылдам жүрді?`,
+    correct:iv(bi),distract:[iv(sp.indexOf(0))],pool:[0,1,2,3,4].map(iv),render:x=>x,
+    sol:`Әр сағатта жүрілген жол: ${sp.map((v,i)=>`${iv(i)} — ${v} км`).join('; ')}.<br>Ең жылдам: <b>${iv(bi)}</b> (${m} км/сағ). Графиктің ең тік бөлігі осы.`};
+}
+
+/* ================= 5. Дөңгелек диаграмма ================= */
+function pcts5(R){const p=[10,10,10,10,10];for(let k=0;k<10;k++)p[R.int(0,4)]+=5;return p;}
+const BUDGET=[['Тамақ','тамаққа'],['Коммуналдық төлем','коммуналдық төлемге'],['Көлік','көлікке'],['Киім','киімге'],['Демалыс','демалысқа'],['Жинақ','жинаққа'],['Білім','білімге']];
+const SPORTS=['Футбол','Баскетбол','Волейбол','Күрес','Жүзу','Шахмат','Теннис'];
+function budget(R){const cats=R.shuffle(BUDGET).slice(0,5),p=pcts5(R),S=R.pick([300000,350000,400000,450000,500000,600000,800000]);return {cats,p,S,fig:pieChart('Отбасы табысының бөлінуі',cats.map(c=>c[0]),p)};}
+function t5a(R){
+  const {cats,p,S,fig}=budget(R),i=R.int(0,4),ans=S*p[i]/100,others=p.map((x,j)=>j!==i?S*x/100:null);
+  return {fig,q:`Диаграммада отбасы табысының қалай бөлінетіні көрсетілген. Отбасының айлық табысы ${tg(S)}. ${cap(cats[i][1])} неше теңге бөлінеді?`,
+    correct:ans,distract:[...R.shuffle(others),S*p[i]/1000],render:tg,
+    sol:`${cap(cats[i][1])} табыстың ${p[i]}%-ы бөлінеді.<br>${fmt(S)} · ${p[i]} : 100 = <b>${tg(ans)}</b>.`};
+}
+function t5b(R){
+  let b=budget(R),i=0,j=1;
+  for(let k=0;k<100;k++){i=R.int(0,4);j=R.int(0,4);if(b.p[i]>b.p[j])break;if(k===99){b=budget(R);}}
+  if(!(b.p[i]>b.p[j])){i=b.p.indexOf(Math.max(...b.p));j=b.p.indexOf(Math.min(...b.p));}
+  const {cats,p,S,fig}=b,ans=S*(p[i]-p[j])/100;
+  return {fig,q:`Диаграммада отбасы табысының қалай бөлінетіні көрсетілген. Айлық табыс — ${tg(S)}. ${cap(cats[i][1])} бөлінетін ақша ${cats[j][1]} бөлінетін ақшадан неше теңгеге көп?`,
+    correct:ans,distract:[S*p[i]/100,S*(p[i]+p[j])/100,S*(p[i]-p[j])/1000],render:tg,
+    sol:`Айырмасы: ${p[i]}% − ${p[j]}% = ${p[i]-p[j]}%.<br>${fmt(S)} · ${p[i]-p[j]} : 100 = <b>${tg(ans)}</b>.`};
+}
+function t5c(R){
+  const sp=R.shuffle(SPORTS).slice(0,5),p=pcts5(R),N=R.pick([120,160,200,240,300,400,500]),i=R.int(0,4),ans=N*p[i]/100;
+  return {fig:pieChart('Сүйікті спорт түрі',sp,p),q:`Диаграммада ${N} оқушының арасында жүргізілген «Сүйікті спорт түрің қандай?» сауалнамасының нәтижесі көрсетілген. «${sp[i]}» деп жауап берген оқушылар саны нешеу?`,
+    correct:ans,distract:[N*p[(i+1)%5]/100,p[i],ans+N/20,ans-N/20],render:x=>fmt(x)+' оқушы',
+    sol:`«${sp[i]}» — ${p[i]}%.<br>${N} · ${p[i]} : 100 = <b>${fmt(ans)} оқушы</b>.`};
+}
+function t5d(R){
+  const sp=R.shuffle(SPORTS).slice(0,5),p=pcts5(R),i=R.int(0,4),ans=p[i]*3.6;
+  return {fig:pieChart('Сүйікті спорт түрі',sp,p),q:`Диаграммада оқушылардың сүйікті спорт түрлері бойынша сауалнама нәтижесі көрсетілген. «${sp[i]}» секторына сәйкес центрлік бұрыш неше градус?`,
+    correct:ans,distract:[p[i],360-ans,p[(i+2)%5]*3.6,ans+18],render:x=>fmt(x)+'°',
+    sol:`Толық дөңгелек — 360°, ол 100%-ға сәйкес.<br>360° · ${p[i]} : 100 = <b>${fmt(ans)}°</b>.`};
+}
+
+/* ================= 6. Кестелер мен тарифтер ================= */
+function t6a(R){
+  const name=R.pick(NAMES); let pl,M,c;
+  for(let k=0;k<300;k++){
+    pl=[{n:'«Үнемді»',F:R.pick([1500,2000,2500]),I:R.pick([100,150,200]),e:R.pick([15,20,25])},
+        {n:'«Оңтайлы»',F:R.pick([3000,3500,4000]),I:R.pick([300,400,500]),e:R.pick([10,15])},
+        {n:'«Шексіз»',F:R.pick([5000,5500,6000,6500]),I:Infinity,e:0}];
+    M=R.int(4,16)*50; c=pl.map(p=>p.F+Math.max(0,M-p.I)*p.e); const mn=Math.min(...c);
+    if(c.filter(x=>x===mn).length===1&&new Set(c).size===3) break;
+  }
+  const mn=Math.min(...c),bi=c.indexOf(mn);
+  const fig=table(['Тариф','Айлық төлем','Тегін минут','Артық 1 минут'],pl.map(p=>[p.n,tg(p.F),p.I===Infinity?'шексіз':p.I,p.I===Infinity?'—':tg(p.e)]));
+  const line=(p,ci)=>(p.I===Infinity||M<=p.I)?`${p.n}: ${tg(ci)}`:`${p.n}: ${fmt(p.F)} + (${M} − ${p.I}) · ${p.e} = ${tg(ci)}`;
+  return {fig,q:`${name} айына шамамен ${M} минут сөйлеседі. Кестеде ұялы байланыс тарифтері берілген. Ол өзіне ең тиімді тарифті таңдаса, айына неше теңге төлейді?`,
+    correct:mn,distract:[...c.filter((_,i)=>i!==bi),pl[0].F],render:tg,
+    sol:pl.map((p,i)=>line(p,c[i])).join('<br>')+`<br>Ең тиімдісі — ${pl[bi].n}: <b>${tg(mn)}</b>.`};
+}
+function t6b(R){
+  const a=R.pick([300,400,500]),k=R.pick([120,130,140,150,160]),df=R.pick([20,30,40,50]),x=R.int(4,15),m=k-df,b=a+x*df;
+  const fig=table(['Такси қызметі','Отырғызу ақысы','1 км бағасы'],[['«Жылдам»',tg(a),tg(k)],['«Сапар»',tg(b),tg(m)]]);
+  return {fig,q:`Кестеде екі такси қызметінің тарифтері берілген. Жол ақысы = отырғызу ақысы + 1 км бағасы × жүрілген жол. Неше километр жол жүргенде екі қызметтің бағасы бірдей болады?`,
+    correct:x,distract:[x+2,x-2,Math.round((b-a)/m)],render:v=>fmt(v)+' км',
+    sol:`Жол ұзындығы x км болсын: ${a} + ${k}x = ${b} + ${m}x.<br>${k-m}x = ${b-a} ⇒ x = <b>${x} км</b>.`};
+}
+function t6c(R){
+  const name=R.pick(NAMES),A=R.pick(CITIES); let B; do{B=R.pick(CITIES);}while(B===A);
+  let T0,deps,durs,arr;
+  for(let k=0;k<100;k++){
+    T0=R.int(42,66)*10; const Dn=R.pick([270,300,330,360]),X=R.pick([50,60,70,80]);
+    const o1=-R.pick([10,15,20,25]),o2=R.pick([5,10,15,20]),o3=o2+R.pick([25,30,35,40]),o4=o3+R.pick([30,40,50]);
+    deps=[T0+o1,T0+o2,T0+o3,T0+o4]; durs=[Dn-R.pick([0,10,20]),Dn,Dn-X,Dn-X+R.pick([10,20,30])]; arr=deps.map((d,i)=>d+durs[i]);
+    if(new Set(arr).size===4) break;
+  }
+  const nums=R.shuffle([101,103,105,107,111,115,117,121]).slice(0,4).sort((a,b)=>a-b);
+  const fig=table(['Рейс','Жөнелу уақыты','Жолдағы уақыт'],deps.map((d,i)=>['№'+nums[i],tm(d),dur(durs[i])]));
+  return {fig,q:`${name} ${A} автовокзалына келгенде сағат ${tm(T0)} болатын. Кестеде ${B} қаласына баратын автобустардың жүру кестесі берілген. ${name} ${B} қаласына ең ерте сағат нешеде жете алады?`,
+    correct:tm(arr[2]),distract:[tm(arr[1]),tm(arr[0]),tm(arr[3])],render:x=>x,
+    sol:`№${nums[0]} рейс ${name} келмей тұрып жөнеліп кеткен.<br>Қалған рейстердің келу уақыты:<br>${[1,2,3].map(i=>`№${nums[i]}: ${tm(deps[i])} + ${dur(durs[i])} = ${tm(arr[i])}`).join('<br>')}<br>Ең ерте: <b>${tm(arr[2])}</b> — №${nums[2]} рейс кешірек жөнелсе де, жолда аз уақыт жүреді.`};
+}
+function t6d(R){
+  const [prod,lo,hi]=R.pick([['шырын',60,110],['сүт',45,80],['айран',40,70]]); let u;
+  for(let k=0;k<100;k++){u=[R.int(lo,hi)*10,R.int(lo,hi)*10,R.int(lo,hi)*10];if(new Set(u).size===3)break;}
+  const sz=[0.5,1,2],pr=u.map((x,i)=>x*sz[i]),mn=Math.min(...u),bi=u.indexOf(mn);
+  const fig=table(['Орама','Көлемі','Бағасы'],sz.map((s,i)=>[`${i+1}-орама`,fmt(s)+' л',tg(pr[i])]));
+  return {fig,q:`Дүкенде ${prod} үш түрлі орамада сатылады (кестені қараңыз). Қай орамада 1 литрдің бағасы ең арзан? Сол орамадағы 1 литрдің бағасы неше теңге?`,
+    correct:mn,distract:[...u.filter((_,i)=>i!==bi),pr[0],pr[bi]],render:tg,
+    sol:sz.map((s,i)=>`${i+1}-орама: ${fmt(pr[i])} : ${fmt(s)} = ${fmt(u[i])} теңге/л`).join('<br>')+`<br>Ең арзаны — ${bi+1}-орама: 1 литрі <b>${tg(mn)}</b>.`};
+}
+
+/* ================= 7. Практикалық геометрия ================= */
+function t7a(R){
+  const A=R.int(6,10),B=R.int(5,8),C=R.int(2,A-3),D=R.int(2,B-2),p=R.pick([3500,4000,4500,5000,5500,6000]),S=A*B-C*D,ans=S*p;
+  return {fig:floorPlan(A,B,C,D),q:`Суретте бөлменің жоспары берілген. Бөлменің еденіне ламинат төселеді. 1 м² ламинаттың бағасы ${tg(p)}. Ламинатқа барлығы неше теңге жұмсалады?`,
+    correct:ans,distract:[A*B*p,2*(A+B)*p,(A-C)*(B-D)*p],render:tg,
+    sol:`Еден ауданы: тіктөртбұрыштың ауданынан қиылған бөлікті азайтамыз.<br>${A} · ${B} − ${C} · ${D} = ${A*B} − ${C*D} = ${S} м².<br>Құны: ${S} · ${fmt(p)} = <b>${tg(ans)}</b>.`};
+}
+function t7b(R){
+  const a=R.int(12,30),b=R.int(8,20),g=R.pick([2,3,4]),p=R.pick([2000,2500,3000,3500]),L=2*(a+b)-g,ans=L*p;
+  return {fig:fencePlan(a,b,g),q:`Суретте ұзындығы ${a} м, ені ${b} м тіктөртбұрыш пішінді бақша берілген. Бақшаны қоршау керек, бірақ ені ${g} м қақпа орнына қоршау салынбайды. Қоршаудың 1 метрі ${tg(p)} тұрады. Қоршауға барлығы неше теңге жұмсалады?`,
+    correct:ans,distract:[2*(a+b)*p,(a+b-g)*p,(2*(a+b)+g)*p],render:tg,
+    sol:`Периметр: 2 · (${a} + ${b}) = ${2*(a+b)} м.<br>Қоршау ұзындығы: ${2*(a+b)} − ${g} = ${L} м.<br>Құны: ${L} · ${fmt(p)} = <b>${tg(ans)}</b>.`};
+}
+function t7c(R){
+  const [a,b,c]=R.pick([[1.5,2,2.5],[1.8,2.4,3],[2.4,3.2,4],[3,4,5],[0.7,2.4,2.5],[1.2,3.5,3.7]]);
+  return {fig:ladderFig(a,b,c),q:`Ұзындығы ${fmt(c)} м баспалдақ тік қабырғаға сүйеп қойылған. Баспалдақтың төменгі ұшы қабырғадан ${fmt(a)} м қашықтықта тұр. Баспалдақтың жоғарғы ұшы жерден қандай биіктікте (h)?`,
+    correct:b,distract:[r2(c-a),r2(Math.sqrt(c*c+a*a)),r2(b+0.5)],step:0.5,render:x=>fmt(x)+' м',
+    sol:`Баспалдақ, қабырға және жер тікбұрышты үшбұрыш құрайды. Пифагор теоремасы бойынша:<br>h² = ${fmt(c)}² − ${fmt(a)}² = ${fmt(c*c)} − ${fmt(a*a)} = ${fmt(b*b)}.<br>h = √${fmt(b*b)} = <b>${fmt(b)} м</b>.`};
+}
+function t7d(R){
+  const d=R.pick([4,5,6,8,10,12,14]),ans=r2(3.14*d);
+  return {fig:poolFig(d),q:`Дөңгелек бассейннің диаметрі ${d} м. Бассейннің шетін бойлай әшекейлі жиек салынбақ. Жиектің ұзындығы неше метр? (π ≈ 3,14)`,
+    correct:ans,distract:[r2(3.14*d/2),r2(3.14*(d/2)**2),r2(6.28*d)],render:x=>fmt(x)+' м',
+    sol:`Шеңбердің ұзындығы: C = π · d.<br>C = 3,14 · ${d} = <b>${fmt(ans)} м</b>.`};
+}
+
+/* ================= 8. Ықтималдық және комбинаторика ================= */
+function t8a(R){
+  const r=R.int(2,9),b=R.int(2,9),g=R.int(2,9),t=r+b+g,[cw,,k]=R.pick([['қызыл','k-red',r],['көк','k-blue',b],['жасыл','k-green',g]]),not=R.f()<0.5;
+  const ans=not?fr(t-k,t):fr(k,t);
+  return {fig:ballsFig(R,[['k-red',r],['k-blue',b],['k-green',g]]),q:`Қорапта ${r} қызыл, ${b} көк және ${g} жасыл шар бар. Қораптан кездейсоқ бір шар алынады. Оның ${cw} ${not?'болмау':'болу'} ықтималдығы қандай?`,
+    correct:ans,distract:[not?fr(k,t):fr(t-k,t),k<=t-k?fr(k,t-k):null,fr(1,3),not?fr(t-k,t+1):fr(k+1,t),fr(1,k)],pool:[fr(1,2),fr(1,4),fr(2,3),fr(1,5)],...FRAC,
+    sol:`Барлық шар: ${r} + ${b} + ${g} = ${t}.<br>${not?`${cap(cw)} емес шарлар: ${t} − ${k} = ${t-k}.`:`${cap(cw)} шарлар саны: ${k}.`}<br>P = ${not?t-k:k}/${t}${(not?t-k:k)/t!==ans.n/ans.d||ans.d!==t?' = '+frTxt(ans):''} → <b>${frTxt(ans)}</b>.`};
+}
+function t8b(R){
+  const S=R.int(3,11),w=6-Math.abs(S-7),ans=fr(w,36),SUF={3:'3-ке',4:'4-ке',5:'5-ке',6:'6-ға',7:'7-ге',8:'8-ге',9:'9-ға',10:'10-ға',11:'11-ге'},pairs=[];
+  for(let a=1;a<=6;a++){const b=S-a;if(b>=1&&b<=6)pairs.push(`(${a}; ${b})`);}
+  return {q:`Екі ойын сүйегі (кубик) бір мезгілде лақтырылды. Түскен ұпайлар қосындысының ${SUF[S]} тең болу ықтималдығы қандай?`,
+    correct:ans,distract:[fr(1,6),fr(w,12),fr(w+1,36),fr(1,11)],pool:[fr(1,9),fr(1,12),fr(1,18),fr(5,36)],...FRAC,
+    sol:`Барлық мүмкін нәтиже: 6 · 6 = 36.<br>Қолайлы нәтижелер: ${pairs.join(', ')} — барлығы ${w}.<br>P = ${w}/36 = <b>${frTxt(ans)}</b>.`};
+}
+function t8c(R){
+  const a=R.int(2,5),b=R.int(2,4),c=R.int(2,3),name=R.pick(NAMES),ans=a*b*c;
+  return {q:`Шкафта ${a} көйлек, ${b} шалбар және ${c} жұп аяқ киім бар. ${name} бір көйлек, бір шалбар және бір жұп аяқ киім таңдап киеді. Ол неше түрлі жиынтық құрай алады?`,
+    correct:ans,distract:[a+b+c,a*b+c,a*b],
+    sol:`Көбейту ережесі бойынша: ${a} · ${b} · ${c} = <b>${ans}</b> түрлі жиынтық.`};
+}
+function t8d(R){
+  const n=R.int(15,30),ans=n*(n-1);
+  return {q:`Сыныпта ${n} оқушы бар. Олардың ішінен сынып старостасы мен оның көмекшісін неше тәсілмен таңдауға болады?`,
+    correct:ans,distract:[ans/2,n*n,2*n],
+    sol:`Старостаны ${n} тәсілмен, көмекшісін қалған ${n-1} оқушының ішінен таңдаймыз.<br>${n} · ${n-1} = <b>${ans}</b> тәсіл. (Рөлдері әртүрлі, сондықтан 2-ге бөлінбейді.)`};
+}
+function t8e(R){
+  const nm=[['көк','k-blue'],['қызыл','k-red'],['сары','k-yellow'],['жасыл','k-green']],cnt=[1,1,1,1];
+  for(let i=0;i<4;i++) cnt[R.int(0,3)]++;
+  const cols=[];cnt.forEach((c,i)=>{for(let j=0;j<c;j++)cols.push(nm[i][1]);});
+  const ti=R.int(0,3),k=cnt[ti],cw=nm[ti][0],not=R.f()<0.4,ans=not?fr(8-k,8):fr(k,8);
+  return {fig:spinnerFig(R,R.shuffle(cols)),q:`Суреттегі айналмалы дөңгелек 8 тең секторға бөлінген. Дөңгелекті айналдырғанда көрсеткіштің ${cw} секторға ${not?'тоқтамау':'тоқтау'} ықтималдығы қандай?`,
+    correct:ans,distract:[not?fr(k,8):fr(8-k,8),fr(1,4),k<=8-k?fr(k,8-k):fr(1,2),fr(not?7-k:k+1,8),fr(1,8)],pool:[fr(1,2),fr(3,4),fr(1,3),fr(2,3)],...FRAC,
+    sol:`Суреттегі ${cw} секторлар саны: ${k}, барлық сектор: 8.<br>P = ${not?`(8 − ${k}) / 8 = ${8-k}/8`:`${k}/8`} = <b>${frTxt(ans)}</b>.`};
+}
+
+/* ================= 9. Логика және заңдылық ================= */
+function t9a(R){
+  const sq=R.f()<0.5,k=R.int(8,30),ans=sq?3*k+1:2*k+1;
+  return {fig:sticksFig(sq),q:`Сіріңкелерден суреттегідей фигуралар құрастырылған. Осы заңдылықты сақтай отырып, ${k}-фигураны құрастыру үшін неше сіріңке қажет?`,
+    correct:ans,distract:sq?[3*k,4*k,3*k+3]:[2*k,3*k,2*k+3],
+    sol:sq?`Сіріңке саны: 4, 7, 10, … — әр жаңа шаршыға 3 сіріңке қосылады.<br>n-фигураға 3n + 1 сіріңке керек: 3 · ${k} + 1 = <b>${ans}</b>.`:`Сіріңке саны: 3, 5, 7, … — әр жаңа үшбұрышқа 2 сіріңке қосылады.<br>n-фигураға 2n + 1 сіріңке керек: 2 · ${k} + 1 = <b>${ans}</b>.`};
+}
+function t9b(R){
+  const type=R.int(0,5); let seq=[],ans,rule,alt=null;
+  if(type===0){const op=R.pick([1,-1]);let x=R.int(2,5);for(let i=0;i<5;i++){seq.push(x);x=2*x+op;}ans=x;rule=`Әр мүше алдыңғы мүшені 2-ге көбейтіп, 1 ${op>0?'қосқанға':'азайтқанға'} тең`;}
+  else if(type===1){let x=R.int(1,10),d=R.int(1,5);const inc=R.int(1,3),ds=[];for(let i=0;i<5;i++){seq.push(x);ds.push(d);x+=d;d+=inc;}ans=x;rule=`Көрші мүшелердің айырмасы: ${ds.slice(0,4).join(', ')}, … — әр айырма алдыңғысынан ${inc} бірлікке артық. Келесі айырма — ${ds[4]}`;}
+  else if(type===2){const m=R.pick([2,3]);let x=m===3?R.int(1,2):R.int(1,5);for(let i=0;i<5;i++){seq.push(x);x*=m;}ans=x;rule=`Әр мүше алдыңғысынан ${m} есе үлкен`;}
+  else if(type===3){const s1=R.int(1,9),d1=R.int(2,5),s2=R.int(20,40),d2=R.pick([-3,-2,2,3,4]);for(let i=0;i<3;i++){seq.push(s1+i*d1);seq.push(s2+i*d2);}ans=s1+3*d1;alt=s2+3*d2;rule=`Тақ орындағы мүшелер ${d1} бірлікке артады, ал жұп орындағы мүшелер ${Math.abs(d2)} бірлікке ${d2>0?'артады':'кемиді'}. Келесі (7-) мүше тақ орында тұр`;}
+  else if(type===4){let a=R.int(1,5),b=R.int(1,6);seq=[a,b];while(seq.length<6)seq.push(seq[seq.length-1]+seq[seq.length-2]);ans=seq[4]+seq[5];rule=`Әр мүше алдыңғы екі мүшенің қосындысына тең: ${seq[4]} + ${seq[5]}`;}
+  else {const k=R.int(2,5);let x=R.int(1,5);for(let i=0;i<6;i++){seq.push(x);x=i%2===0?x*2:x+k;}ans=x;rule=`Амалдар кезектесіп келеді: ×2, +${k}, ×2, +${k}, … Келесі амал — ×2`;}
+  const n=seq.length,lin=seq[n-1]+(seq[n-1]-seq[n-2]);
+  return {q:`Заңдылықты анықтап, сұрақ белгісінің орнына келетін санды табыңыз:<div class="seq">${seq.join(', ')}, ?</div>`,
+    correct:ans,distract:[alt,lin,ans+2,ans-1],neg:false,
+    sol:`${rule}.<br>Ізделген сан: <b>${ans}</b>.`};
+}
+function t9c(R){
+  const cross=R.f()<0.5,w1=R.int(0,6); let off,q,sol;
+  if(cross){
+    const m=R.pick([0,2,3,4,5,6,7,8,9,10]),L=MON_L[m],d1=R.int(L-10,L),d2=R.int(5,25);
+    off=L-d1+d2;
+    q=`${cap(MON_G[m])} ${d1}-күні ${DAYS[w1]} болды. ${cap(MON_G[m+1])} ${d2}-күні аптаның қай күні болады?`;
+    sol=`${cap(MON_F[m])} айында ${L} күн бар. ${d1}-күннен ай соңына дейін ${L-d1} күн, оған тағы ${d2} күн қосамыз: ${L-d1} + ${d2} = ${off} күн.`;
+  }else{
+    const m=R.int(0,11),L=MON_L[m],d1=R.int(1,7),d2=R.int(15,L);
+    off=d2-d1;
+    q=`${cap(MON_G[m])} ${d1}-күні ${DAYS[w1]} болды. Осы айдың ${d2}-күні аптаның қай күні болады?`;
+    sol=`${d2} − ${d1} = ${off} күн өтеді.`;
+  }
+  const ai=(w1+off)%7,rem=off%7;
+  sol+=`<br>${off} = 7 · ${Math.floor(off/7)} + ${rem}, яғни ${Math.floor(off/7)} толық апта${rem?` және ${rem} күн`:''}.<br>${cap(DAYS[w1])} күнінен ${rem?`${rem} күн кейін`:'толық апталардан кейін дәл сол күн'} — <b>${cap(DAYS[ai])}</b>.`;
+  return {q,correct:cap(DAYS[ai]),distract:[cap(DAYS[(ai+1)%7]),cap(DAYS[(ai+6)%7]),cap(DAYS[(ai+2)%7])],render:x=>x,sol};
+}
+function t9d(R){
+  const opts=[];
+  for(const [k,m] of [[4,2],[3,2],[5,3],[7,4],[4,3],[5,2]]) for(let t=2;t<=30;t++){const x=t*(m-1)/(k-m);if(Number.isInteger(x)&&x>=4&&x<=14&&k*x>=24&&k*x<=50)opts.push([k,m,t,x]);}
+  const [k,m,t,x]=R.pick(opts);
+  return {q:`Қазір әке ұлынан ${k} есе үлкен. ${t} жылдан кейін әке ұлынан ${m} есе үлкен болады. Ұлы қазір неше жаста?`,
+    correct:x,distract:[x+t,k*x,x+2,x-2],render:v=>v+' жаста',
+    sol:`Ұлының жасы x болсын, әкесінікі — ${k}x.<br>${t} жылдан кейін: ${k}x + ${t} = ${m}(x + ${t}).<br>${k}x + ${t} = ${m}x + ${m*t} ⇒ ${k-m}x = ${(m-1)*t} ⇒ x = <b>${x}</b>.<br>Тексеру: әкесі ${k*x} жаста; ${t} жылдан кейін ${k*x+t} және ${x+t}, ${k*x+t} : ${x+t} = ${m}.`};
+}
+function t9e(R){
+  const n=R.int(6,15),ans=n*(n-1)/2;
+  return {q:`Кездесуге ${n} дос келді. Әрқайсысы қалғандарының әрқайсысымен бір реттен қол алысып амандасты. Барлығы неше рет қол алысу болды?`,
+    correct:ans,distract:[n*(n-1),n*n,(n-1)*(n-2)/2],
+    sol:`Әр адам қалған ${n-1} адаммен қол алысады: ${n} · ${n-1} = ${n*(n-1)}.<br>Бірақ әр қол алысу екі рет саналды, сондықтан 2-ге бөлеміз: ${n*(n-1)} : 2 = <b>${ans}</b>.`};
+}
+
+/* ================= 10. Уақыт, жылдамдық, өлшем бірліктері ================= */
+function t10a(R){
+  const A=R.pick(CITIES); let B; do{B=R.pick(CITIES);}while(B===A);
+  const dep=R.int(14,23)*60+R.pick([0,10,15,20,30,40,45,50]),H=R.int(3,14),M=R.pick([15,20,25,35,40,45,50,55]),arr=dep+H*60+M;
+  return {q:`Пойыз ${A} қаласынан жөнелгенде сағат ${tm(dep)} болатын. Ол жолда ${H} сағат ${M} минут жүрді. Пойыз ${B} қаласына сағат нешеде келді? (Екі қалада уақыт бірдей.)`,
+    correct:tm(arr),distract:[tm(arr-60),tm(arr+60),tm(dep+H*60-M)],render:x=>x,
+    sol:`${tm(dep)} + ${H} сағ ${M} мин = <b>${tm(arr)}</b>${arr>=1440?' (келесі күні)':''}.<br><i>60 минут = 1 сағат; 24:00-ден кейін уақыт 00:00-ден қайта басталады.</i>`};
+}
+function t10b(R){
+  let a,b,t1,t2,S,T;
+  for(let k=0;k<500;k++){a=R.int(4,9)*10;b=R.int(4,9)*10;t1=R.int(1,4);t2=R.int(1,4);S=a*t1+b*t2;T=t1+t2;if(a!==b&&t1!==t2&&S%T===0)break;}
+  if(!(a!==b&&t1!==t2&&S%T===0)){a=60;b=90;t1=2;t2=1;S=210;T=3;}
+  const ans=S/T;
+  return {q:`Автобус алдымен ${t1} сағат ${a} км/сағ жылдамдықпен, содан кейін ${t2} сағат ${b} км/сағ жылдамдықпен жүрді. Автобустың бүкіл жолдағы орташа жылдамдығы қандай?`,
+    correct:ans,distract:[(a+b)/2,ans+5,ans-5],render:x=>fmt(x)+' км/сағ',
+    sol:`Жол: ${a} · ${t1} + ${b} · ${t2} = ${a*t1} + ${b*t2} = ${S} км.<br>Уақыт: ${t1} + ${t2} = ${T} сағ.<br>v = ${S} : ${T} = <b>${fmt(ans)} км/сағ</b>.<br><i>Жылдамдықтардың жай орташасы (${fmt((a+b)/2)}) бұл жерде дұрыс емес, өйткені уақыттары әртүрлі.</i>`};
+}
+function t10c(R){
+  const q=R.pick([50,100,150,200,250]),h=R.int(2,10),V=h*q*60/1000;
+  return {q:`Бассейннің көлемі ${fmt(V)} м³. Құбырдан минутына ${q} литр су ағады. Бос бассейн неше сағатта толады? (1 м³ = 1000 литр)`,
+    correct:h,distract:[h*60,h*6,h+2],render:x=>fmt(x)+' сағ',
+    sol:`Көлемі литрмен: ${fmt(V)} · 1000 = ${fmt(V*1000)} л.<br>Уақыт: ${fmt(V*1000)} : ${q} = ${h*60} мин = <b>${h} сағ</b>.`};
+}
+function t10d(R){
+  let t,v1,v2,D;
+  for(let k=0;k<200;k++){t=R.pick([1,1.5,2,2.5,3,4]);v1=R.int(10,20);v2=R.int(10,20);D=t*(v1+v2);if(Number.isInteger(D)&&v1!==v2)break;}
+  return {q:`Арақашықтығы ${D} км екі елді мекеннен бір мезгілде бір-біріне қарама-қарсы екі велосипедші шықты. Біреуінің жылдамдығы ${v1} км/сағ, екіншісінікі — ${v2} км/сағ. Олар неше сағаттан кейін кездеседі?`,
+    correct:t,distract:[r2(D/Math.max(v1,v2)),t*2,t+1],step:0.5,render:x=>fmt(x)+' сағ',
+    sol:`Жақындасу жылдамдығы: ${v1} + ${v2} = ${v1+v2} км/сағ.<br>t = ${D} : ${v1+v2} = <b>${fmt(t)} сағ</b>.`};
+}
+
+/* ================= Нұсқаларды құрастыру ================= */
+const SLOTS=[
+  ['Пайыздар',[t1a,t1b,t1c,t1d]],
+  ['Пропорция',[t2a,t2b,t2c,t2d]],
+  ['Бағанды диаграмма',[t3a,t3b,t3c,t3d]],
+  ['График',[t4a,t4b,t4c,t4d]],
+  ['Дөңгелек диаграмма',[t5a,t5b,t5c,t5d]],
+  ['Кесте және тарифтер',[t6a,t6b,t6c,t6d]],
+  ['Практикалық геометрия',[t7a,t7b,t7c,t7d]],
+  ['Ықтималдық',[t8a,t8b,t8c,t8d,t8e]],
+  ['Логика және заңдылық',[t9a,t9b,t9c,t9d,t9e]],
+  ['Уақыт және қозғалыс',[t10a,t10b,t10c,t10d]]
+];
+function genVariant(v){
+  return SLOTS.map(([topic,ts],s)=>{
+    const R=makeR(v*7919+s*104729+2027),g=ts[(v-1+s)%ts.length](R),o=buildOptions(R,g);
+    return {topic,q:g.q,fig:g.fig||'',options:o.options,answer:o.answer,sol:g.sol};
+  });
+}
+
+/* ================= Интерфейс ================= */
+function initUI(){
+  const app=document.getElementById('app'),KEY='matsauat-best';
+  let timerId=null,state=null;
+  const mmss=s=>pad(Math.floor(s/60))+':'+pad(s%60);
+  const loadBest=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){return {};}};
+  const saveBest=(v,s)=>{try{const b=loadBest();if(b[v]==null||s>b[v]){b[v]=s;localStorage.setItem(KEY,JSON.stringify(b));}}catch(e){}};
+
+  /* ---------- Жаңа функциялар: рейтинг, A4, бөлісу ---------- */
+  const BKEY='matsauat-board',NKEY='matsauat-name';
+  /* Барлығына ортақ рейтинг керек болса, сервер мекенжайын жазыңыз: POST {API_URL}/score, GET {API_URL}/top */
+  const API_URL='';
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+  const rankOf=s=>s===10?'Математика шебері 🏅':s>=8?'Үздік 🌟':s>=5?'Жақсы 👍':'Жаттығуды жалғастыр 💪';
+  const cmpB=(a,b)=>b.score-a.score||a.sec-b.sec;
+  const loadBoard=()=>{try{const b=JSON.parse(localStorage.getItem(BKEY)||'[]');return Array.isArray(b)?b:[];}catch(e){return [];}};
+  function addBoard(e){
+    try{const b=loadBoard();b.push(e);b.sort(cmpB);localStorage.setItem(BKEY,JSON.stringify(b.slice(0,50)));}catch(_){}
+    if(API_URL){fetch(API_URL+'/score',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(e)}).catch(()=>{});}
+  }
+  function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2600);}
+  async function copyText(t){
+    try{await navigator.clipboard.writeText(t);return true;}
+    catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy');}catch(_){}a.remove();return ok;}
+  }
+  function dl(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);}
+
+  function boardHtml(list){
+    const rows=list.slice(0,10).map((e,i)=>`<li><span class="bp">${['🥇','🥈','🥉'][i]||i+1}</span><span class="bn">${esc(e.name)}</span><span class="bv">${e.v}-нұсқа</span><span class="bs">${e.score}/10 · ${mmss(e.sec)}</span></li>`).join('');
+    return `<section class="card board" id="board"><h2>🏆 Үздіктер тобы</h2><p class="meta">8 және одан көп балл жинағандар осында қосылады.${API_URL?'':' Рейтинг осы құрылғыда сақталады.'}</p>${rows?`<ol>${rows}</ol>`:'<p class="meta">Әзірге ешкім жоқ — бірінші болыңыз!</p>'}</section>`;
+  }
+  function shareText(){
+    const s=state,grid=s.qs.map((q,i)=>s.ans[i]===null?'⬜':s.ans[i]===q.answer?'🟩':'🟥').join('');
+    return '📐 Математикалық сауаттылық · '+s.v+'-нұсқа\n'+grid+'\n'+s.score+'/10 · ⏱ '+mmss(s.sec)+'\nСен де тапсырып көр 👇';
+  }
+  function afterCheck(){
+    if(!state||state.saved) return;
+    state.saved=true;
+    const s=state; let note;
+    if(s.anon) note='🕶 Жасырын режим: нәтиже рейтингке қосылған жоқ.';
+    else if(s.score>=8){addBoard({name:s.name,v:s.v,score:s.score,sec:s.sec,ts:Date.now()});note='🏆 Құттықтаймыз, '+esc(s.name)+'! Сіз Үздіктер тобына қосылдыңыз.';}
+    else note='Үздіктер тобына кіру үшін кемінде 8 балл керек. Қайта тапсырып көріңіз!';
+    const card=document.querySelector('#res .result');
+    if(card) card.insertAdjacentHTML('beforeend',`<div class="note"><b>${rankOf(s.score)}</b></div><div class="note">${note}</div>
+      <div class="rtools"><button type="button" class="btn" data-act="share">📤 Бөлісу</button><button type="button" class="btn" data-act="card">🖼 Нәтиже картасы</button><button type="button" class="btn" data-act="a4">🖨 A4 нұсқа</button><button type="button" class="btn" data-act="a4key">🔑 Кілттер</button></div>`);
+  }
+  function cardBlob(){
+    const s=state,W=1080,H=1080,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),F='system-ui,Arial,sans-serif';
+    const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#0d8bb0');g.addColorStop(1,'#1f3c88');x.fillStyle=g;x.fillRect(0,0,W,H);
+    x.textAlign='center';x.fillStyle='#fff';
+    x.font='700 44px '+F;x.fillText('Математикалық сауаттылық · ҰБТ',W/2,110);
+    x.font='500 38px '+F;x.globalAlpha=.85;x.fillText(s.v+'-нұсқа',W/2,170);x.globalAlpha=1;
+    if(s.name){x.font='800 64px '+F;x.fillText(s.name.slice(0,26),W/2,290);}
+    x.font='800 260px '+F;x.fillText(s.score+'/10',W/2,560);
+    x.font='700 52px '+F;x.fillText(rankOf(s.score),W/2,650);
+    const sz=84,gp=16,x0=(W-(5*sz+4*gp))/2;
+    s.qs.forEach((q,i)=>{const px=x0+(i%5)*(sz+gp),py=720+Math.floor(i/5)*(sz+gp),a=s.ans[i];
+      x.fillStyle=a===null?'#8a94a6':a===q.answer?'#2fbf71':'#e5484d';x.beginPath();if(x.roundRect)x.roundRect(px,py,sz,sz,18);else x.rect(px,py,sz,sz);x.fill();
+      x.fillStyle='#fff';x.font='800 40px '+F;x.fillText(String(i+1),px+sz/2,py+sz/2+14);});
+    x.font='500 36px '+F;x.fillText('⏱ '+mmss(s.sec)+'  ·  Сен де тапсырып көр!',W/2,1010);
+    return new Promise(r=>c.toBlob(r,'image/png'));
+  }
+
+  /* A4 сурет (ксерокс) */
+  const PCSS=`.pp{--bg:#fff;--card:#fff;--ink:#000;--ink2:#222;--muted:#444;--line:#aaa;--accent:#000;--accent-soft:#e9e9e9;--gold:#444;--water:#e6eef3;--garden:#eef3ea;--s0:#333;--s1:#888;--s2:#bbb;--s3:#555;--s4:#a0a0a0;--s5:#ddd;width:794px;height:1123px;padding:34px 44px;background:#fff;color:#000;font:14px/1.4 Arial,sans-serif;position:relative;overflow:hidden;box-sizing:border-box}
+.pp.pm{height:auto;overflow:visible;width:706px;padding:0}
+.pp .ph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:8px;font-weight:700}
+.pp .ph b{font-size:18px}
+.pp .pn{margin:8px 0 4px;font-size:14px}
+.pp .ul{display:inline-block;border-bottom:1px solid #000;min-width:60px;height:18px;vertical-align:bottom}
+.pp .pq{padding:8px 0;border-bottom:1px dashed #999}
+.pp .po{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin-top:6px}
+.pp .po>span{display:flex;align-items:center;gap:4px}
+.pp .fig{max-width:340px;margin:4px auto}
+.pp .seq{font-size:17px}
+.pp .tbl{font-size:13px}
+.pp .tbl th,.pp .tbl td{border-color:#777;padding:4px 6px}
+.pp .psol{font-size:13px;margin-top:4px;color:#222}
+.pp .pf{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:12px;color:#555}`;
+  function toPNG(html,css){
+    return new Promise((res,rej)=>{
+      const wrap=document.createElement('div');wrap.innerHTML='<style></style>'+html;wrap.firstChild.textContent=css;
+      const xml=new XMLSerializer().serializeToString(wrap);
+      const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123"><foreignObject x="0" y="0" width="794" height="1123">${xml}</foreignObject></svg>`;
+      const img=new Image();
+      img.onload=()=>{const c=document.createElement('canvas');c.width=1588;c.height=2246;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);c.toBlob(b=>b?res(b):rej(new Error('blob')),'image/png');};
+      img.onerror=()=>rej(new Error('img'));
+      img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+    });
+  }
+  async function dlA4(key){
+    const qs=state.qs,v=state.v,css=document.querySelector('style').textContent+PCSS;
+    const sheet=`<div class="pq"><b>Жауап парағы</b>${table(['',...Array.from({length:10},(_,i)=>i+1)],'ABCD'.split('').map(l=>[l,...Array(10).fill('○')]))}</div>`;
+    const items=key
+      ?qs.map((q,i)=>`<div class="pq"><b>${i+1}-сұрақ. Жауабы: ${'ABCD'[q.answer]})</b> ${q.options[q.answer]}<div class="psol">${q.sol}</div></div>`)
+      :[...qs.map((q,i)=>`<div class="pq"><div class="pqt"><b>${i+1}.</b> ${q.q}</div>${q.fig}<div class="po">${q.options.map((o,j)=>`<span><b>${'ABCD'[j]})</b> ${o}</span>`).join('')}</div></div>`),sheet];
+    const host=document.createElement('div');host.style.cssText='position:fixed;left:-9999px;top:0';
+    host.innerHTML=`<style>${css}</style><div class="pp pm">${items.join('')}</div>`;
+    document.body.appendChild(host);
+    const hs=[...host.querySelectorAll('.pm>.pq')].map(e=>e.getBoundingClientRect().height);
+    host.remove();
+    const HMAX=900,pages=[[]];let cur=0;
+    items.forEach((it,i)=>{if(cur+hs[i]>HMAX&&pages[pages.length-1].length){pages.push([]);cur=0;}pages[pages.length-1].push(it);cur+=hs[i];});
+    const N=pages.length;
+    for(let p=0;p<N;p++){
+      const html=`<div class="pp"><div class="ph"><b>Математикалық сауаттылық — ҰБТ</b><span>${v}-нұсқа${key?' · КІЛТТЕР':''}</span></div>${p===0&&!key?`<div class="pn">Аты-жөні: <span class="ul" style="min-width:260px">${esc(state.name||'')}</span> Күні: <span class="ul" style="min-width:110px"></span> Сынып: <span class="ul" style="min-width:60px"></span></div>`:''}${pages[p].join('')}<div class="pf">${p+1} / ${N}</div></div>`;
+      dl(await toPNG(html,css),`nuska-${v}-${key?'kilt-':''}${p+1}.png`);
+      await sleep(500);
+    }
+    toast('Сурет жүктелді ✅ ('+N+' бет, A4)');
+  }
+
+  /* ---------- Бас бет ---------- */
+  function renderHome(){
+    const best=loadBest();
+    app.innerHTML=`<section class="intro card"><h2>Нұсқаны таңдаңыз</h2><p>Әр нұсқада ҰБТ форматындағы 10 тапсырма бар. Әр сұрақтың бір ғана дұрыс жауабы бар. Жауаптарды белгілеп болған соң «Тексеру» батырмасын басыңыз — нәтиже мен әр есептің толық шешуі шығады.</p>
+      <div class="tags">${SLOTS.map(s=>`<span class="tag">${s[0]}</span>`).join('')}</div></section>
+      ${boardHtml(loadBoard())}
+      <div class="vgrid">${Array.from({length:NV},(_,i)=>{const v=i+1,b=best[v];return `<a class="vbtn" href="#v${v}"><span class="vn">${v}</span><span class="vl">нұсқа</span>${b!=null?`<span class="badge ${b>=8?'hi':b>=5?'mid':'lo'}">${b}/10</span>`:''}</a>`;}).join('')}</div>`;
+    if(API_URL) fetch(API_URL+'/top').then(r=>r.json()).then(l=>{const el=document.getElementById('board');if(el&&Array.isArray(l))el.outerHTML=boardHtml(l);}).catch(()=>{});
+  }
+  function qHtml(q,i){
+    return `<article class="q card" id="q${i}"><div class="qh"><span class="qn">${i+1}</span><span class="topic">${q.topic}</span><span class="mk"></span></div>
+      <div class="qt">${q.q}</div>${q.fig}
+      <div class="opts">${q.options.map((o,j)=>`<button type="button" class="opt" data-q="${i}" data-o="${j}"><span class="ol">${'ABCD'[j]}</span><span class="ot">${o}</span></button>`).join('')}</div>
+      <details class="sol" hidden><summary>Шешуін көру</summary><div>${q.sol}</div></details></article>`;
+  }
+  /* Тест алдындағы экран: аты-жөні немесе жасырын режим */
+  function renderTest(v){
+    const qs=genVariant(v);
+    state={v,qs,ans:Array(qs.length).fill(null),checked:false,start:null,name:'',anon:false};
+    let saved='';try{saved=localStorage.getItem(NKEY)||'';}catch(e){}
+    app.innerHTML=`<div class="bar-top"><a class="back" href="#">← Нұсқалар</a><div class="vt">${v}-нұсқа</div></div>
+      <section class="gatecard card"><h2>👋 Тестке дайынсыз ба?</h2>
+      <p>Аты-жөніңізді жазыңыз. <b>8 және одан көп балл</b> жинасаңыз, <b>🏆 Үздіктер тобына</b> кіресіз.</p>
+      <label for="nm">Аты-жөніңіз</label>
+      <input id="nm" maxlength="40" autocomplete="name" placeholder="Мысалы: Айгерім Сейтқазы" value="${esc(saved)}">
+      <button type="button" class="btn primary" data-act="start">Бастау</button>
+      <button type="button" class="linkbtn" data-act="anon">Жасырын тапсыру (рейтингке кірмеймін)</button>
+      <button type="button" class="btn" data-act="a4">🖨 Ксероксқа A4 суретін жүктеу</button></section>`;
+  }
+  function startTest(name,anon){
+    const v=state.v,qs=state.qs;
+    state.name=name;state.anon=anon;state.start=Date.now();
+    app.innerHTML=`<div class="bar-top"><a class="back" href="#">← Нұсқалар</a><div class="vt">${v}-нұсқа</div><span class="chip" id="prog">0/10</span><span class="chip" id="timer">00:00</span></div>
+      <div id="res"></div>${qs.map(qHtml).join('')}
+      <div class="actions" id="acts"><button type="button" class="btn primary" id="checkBtn">Тексеру</button></div>`;
+    clearInterval(timerId);
+    timerId=setInterval(()=>{const el=document.getElementById('timer');if(el&&state&&!state.checked)el.textContent=mmss(Math.floor((Date.now()-state.start)/1000));},1000);
+    window.scrollTo(0,0);
+  }
+  function check(){
+    const un=state.ans.filter(a=>a===null).length;
+    if(un>0&&!confirm(`${un} сұраққа жауап берілмеді. Нәтижені көрсете берейін бе?`)) return;
+    state.checked=true; clearInterval(timerId);
+    let score=0;
+    state.qs.forEach((q,i)=>{
+      const el=document.getElementById('q'+i),a=state.ans[i],ok=a===q.answer; if(ok)score++;
+      el.querySelectorAll('.opt').forEach((b,j)=>{b.classList.remove('sel');if(j===q.answer)b.classList.add('ok');else if(j===a)b.classList.add('bad');b.disabled=true;});
+      el.querySelector('.mk').innerHTML=a===null?'<span class="mark skip">Жауап жоқ</span>':ok?'<span class="mark ok">Дұрыс</span>':'<span class="mark bad">Қате</span>';
+      const s=el.querySelector('.sol');s.hidden=false;if(!ok)s.open=true;
+    });
+    const sec=Math.floor((Date.now()-state.start)/1000); state.sec=sec; state.score=score; saveBest(state.v,score);
+    const msg=score===10?'Керемет! Барлық жауап дұрыс 🎉':score>=8?'Өте жақсы нәтиже!':score>=5?'Жаман емес. Қате кеткен есептердің шешуін қарап шығыңыз.':'Шешулерді мұқият оқып, нұсқаны қайта орындап көріңіз.';
+    document.getElementById('res').innerHTML=`<section class="result card"><div class="score">${score}<small> / 10</small></div><div class="msg">${msg}</div><div class="meta">Жұмсалған уақыт: ${mmss(sec)}</div>
+      <div class="dots">${state.qs.map((q,i)=>{const a=state.ans[i];return `<button type="button" class="dot ${a===null?'skip':a===q.answer?'ok':'bad'}" data-q="${i}">${i+1}</button>`;}).join('')}</div></section>`;
+    document.getElementById('acts').innerHTML=`<button type="button" class="btn" id="retryBtn">Қайта тапсыру</button>${state.v<NV?`<a class="btn primary" href="#v${state.v+1}">Келесі нұсқа →</a>`:`<a class="btn primary" href="#">Барлық нұсқалар</a>`}`;
+    document.getElementById('prog').textContent=`${score}/10`;
+    afterCheck();
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  function route(){
+    clearInterval(timerId); state=null;
+    const m=location.hash.match(/^#v(\d+)$/),v=m?+m[1]:0;
+    if(v>=1&&v<=NV) renderTest(v); else renderHome();
+    window.scrollTo(0,0);
+  }
+  app.addEventListener('click',e=>{
+    const o=e.target.closest('.opt');
+    if(o&&state&&!state.checked){
+      state.ans[+o.dataset.q]=+o.dataset.o;
+      o.parentNode.querySelectorAll('.opt').forEach(b=>b.classList.toggle('sel',b===o));
+      document.getElementById('prog').textContent=`${state.ans.filter(a=>a!==null).length}/10`;
+      return;
+    }
+    if(e.target.closest('#checkBtn')){check();return;}
+    if(e.target.closest('#retryBtn')){route();return;}
+    const d=e.target.closest('.dot');
+    if(d){document.getElementById('q'+d.dataset.q).scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+  /* Жаңа батырмалар */
+  app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='nm'){const b=app.querySelector('[data-act="start"]');if(b)b.click();}});
+  app.addEventListener('click',async e=>{
+    const b=e.target.closest('[data-act]');if(!b||!state)return;
+    const a=b.dataset.act,inp=document.getElementById('nm');
+    if(a==='start'){
+      const nm=inp.value.trim();
+      if(nm.length<2){inp.classList.add('err');inp.focus();toast('Аты-жөніңізді жазыңыз немесе «Жасырын тапсыру» басыңыз');return;}
+      try{localStorage.setItem(NKEY,nm);}catch(_){}
+      startTest(nm,false);return;
+    }
+    if(a==='anon'){startTest('',true);return;}
+    if(a==='share'){
+      const url=location.href.split('#')[0]+'#v'+state.v,text=shareText();
+      if(navigator.share){try{await navigator.share({title:'Математикалық сауаттылық',text,url});}catch(_){}}
+      else{await copyText(text+'\n'+url);toast('Көшірілді! Енді достарыңа жібер 📋');}
+      return;
+    }
+    if(a==='card'){
+      const blob=await cardBlob(),file=new File([blob],'natije.png',{type:'image/png'});
+      if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],text:shareText()});}catch(_){}}
+      else dl(blob,'natije-'+state.v+'.png');
+      return;
+    }
+    if(a==='a4'||a==='a4key'){
+      if(inp)state.name=inp.value.trim();
+      const t=b.textContent;b.disabled=true;b.textContent='⏳ Дайындалуда…';
+      try{await dlA4(a==='a4key');}catch(err){toast('Суретті жасау мүмкін болмады');}
+      b.disabled=false;b.textContent=t;
+    }
+  });
+  window.addEventListener('hashchange',route);
+  route();
+}
+if(typeof document!=='undefined') initUI();
+</script>
+</body>
+</html>
